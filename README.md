@@ -19,7 +19,7 @@
 <h3>👋 Hello!</h3>
 
 🌱 Currently growing my skills in tech & engineering  
-🔭 Building [MeOnTrail](https://github.com/KarynaMisnik/meontrail)  
+🔭 Always building something 
 📚 Experimenting with technologies  
 ⚡ Fun fact: I like assembling IKEA furniture
 </div>
