@@ -14,18 +14,21 @@
 <div align="center">
 
 <img src="https://github.com/KarynaMisnik/KarynaMisnik/assets/96831988/997d3e8b-7ac0-44ee-a88c-bca826ac7a20" alt="me-octocat" width="250" align="left">
-
+<br>
+<br>
 <div align="left">
 <h3>👋 Hello!</h3>
 
-🌱 Currently growing my skills in tech & engineering  
-🔭 Always building something 
-📚 Experimenting with technologies  
-⚡ Fun fact: I like assembling IKEA furniture
+🌱 Currently growing my skills in tech & engineering   
+🔭 Always building something    
+📚 Experimenting with technologies     
+⚡ Fun fact: I like assembling IKEA furniture   
 </div>
+
 <br clear="left">
 
 </div>
+
 
 <div id="user-content-toc"><div align='center' display='flex'> <h2>🛠️ My Toolbox</h2></div>
 
